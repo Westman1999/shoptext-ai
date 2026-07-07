@@ -1,25 +1,14 @@
 # ShopText AI
 
-AI-verktyg för små e-handlare. Skapar produktbeskrivningar, SEO-titel, meta description, bullet points, FAQ och annonstext.
+AI-verktyg för e-handlare som skapar produkttexter, SEO-text, bullet points, FAQ och annonstexter.
 
-## Lokal körning
+## Miljövariabel
 
-1. Installera Node.js.
-2. Kör `npm install`.
-3. Skapa `.env.local` i roten.
-4. Lägg in:
+Lägg in denna i Vercel:
 
-```env
 GEMINI_API_KEY=din_nyckel_här
-```
 
-5. Kör `npm run dev`.
-6. Öppna `http://localhost:3000`.
+## Kör lokalt
 
-## Deploy
-
-På hostingtjänsten lägger du in environment variable:
-
-```env
-GEMINI_API_KEY=din_nyckel_här
-```
+npm install
+npm run dev
